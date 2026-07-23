@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLAMES Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>🔥 FLAMES</h1>
+    <p class="tagline">Find out your relationship with someone!</p>
+
+    <form id="flames-form" novalidate>
+      <div class="field">
+        <label for="name1">Your name</label>
+        <input type="text" id="name1" name="name1"
+               placeholder="e.g. Alex" autocomplete="off" required />
+      </div>
+
+      <div class="field">
+        <label for="name2">Their name</label>
+        <input type="text" id="name2" name="name2"
+               placeholder="e.g. Sam" autocomplete="off" required />
+      </div>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <p id="error" class="error" role="alert"></p>
+
+    <section id="result" class="result" hidden>
+      <p class="result-icon" id="result-icon"></p>
+      <p class="result-label" id="result-label"></p>
+      <p class="result-desc" id="result-desc"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
